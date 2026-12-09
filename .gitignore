@@ -1,0 +1,103 @@
+# Python bytecode, packaging and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# Virtual environments (recreate locally)
+/venv/
+/venv_*/
+/.venv/
+/.venv_*/
+/env/
+/ENV/
+pyvenv.cfg
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+config.local.py
+config.local.json
+
+# Model downloads and caches
+/hf-cache/
+/hf_cache/
+/huggingface/
+/.cache/
+/cache/
+/ollama/
+/torch_cache/
+/models/*
+# Include only the approved custom runtime wake-word model.
+# Remove this exception if redistribution rights are not confirmed.
+!/models/hey_echo_single.onnx
+*.safetensors
+*.gguf
+*.pth
+*.pt
+*.ckpt
+
+# Private data, conversation history and runtime recordings
+/storage/
+/data/
+/logs/
+/recordings/
+/audio_recordings/
+/temp/
+/tmp/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.jsonl
+
+# Development-only research and old upgrade archives
+/backups/
+/experiments/
+/upgrades docs/
+/project_structure.txt
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.bak
+*.backup
+*.old
+
+# Machine-specific editor and operating system files
+/.idea/
+/.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# Keep source files, requirements files and approved assets tracked.
+# Do not store private recordings in assets/; review every asset before publishing.
